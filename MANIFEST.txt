@@ -1,0 +1,30 @@
+# source => candidate path, no implicit directory copies
+release/README.md => README.md
+release/LICENSE => LICENSE
+release/INTEGRATION.md => INTEGRATION.md
+release/ARCHITECTURE.md => ARCHITECTURE.md
+release/VALIDATION.md => VALIDATION.md
+release/THIRD_PARTY_NOTICES.md => THIRD_PARTY_NOTICES.md
+release/Caddyfile.example => Caddyfile.example
+release/MANIFEST.txt => MANIFEST.txt
+v3/node_modules/three/LICENSE => licenses/three-MIT.txt
+v3/.gitignore => .gitignore
+v3/server.py
+v3/run_evidence.py
+v3/local_preview.py
+v3/register_preview.py
+v3/package.json
+v3/package-lock.json
+v3/universe/index.html
+v3/universe/app.js
+v3/universe/loopforge.js
+v3/universe/scene.js
+v3/universe/planet-appearance.js
+v3/universe/shaders.js
+v3/universe/universe.css
+v3/test_run_evidence.py
+v3/test_preview_registry.py
+v3/verify-projection.mjs
+v3/verify-results.mjs
+v3/verify-stability.mjs
+v3/verify-appearance.mjs

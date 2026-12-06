@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>FDE Nexus · 项目宇宙</title>
+  
+  <link rel="stylesheet" href="/universe.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand"><strong>FDE Nexus</strong></a>
+    <div class="head-actions">
+      <button id="search" class="search-button" aria-keyshortcuts="Control+K Meta+K"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.2"/><path d="m15.5 15.5 4 4"/></svg>搜索项目</button>
+      <span id="source-label" class="source-label" role="status" hidden>演示数据</span>
+      <a id="current-entry" class="native-link" hidden>历史入口 · 打开当前 Nexus</a>
+      <span id="connection" class="connection" role="status">连接 LoopForge</span>
+      <button id="inbox" class="icon-button" aria-label="待处理提醒" title="待处理提醒"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8a5 5 0 0 0-10 0c0 7-3 7-3 9h16c0-2-3-2-3-9m-7 12a2 2 0 0 0 4 0"/></svg></button>
+      <a id="settings" class="avatar" aria-label="LoopForge 成员设置" title="LoopForge 成员设置" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5 20v-1.5a7 7 0 0 1 14 0V20"/></svg></a>
+    </div>
+  </header>
+  <main id="space">
+    <canvas id="universe" aria-label="实时三维项目宇宙"></canvas>
+    <section class="space-heading">
+      <h1 id="space-title" class="visually-hidden">项目星图</h1>
+      <button id="back" class="outline back" hidden>← 返回项目星图</button>
+    </section>
+    <div id="labels" class="sky-labels" role="group" aria-label="项目"></div>
+    <div id="orbit-labels" class="orbit-labels" role="group" aria-label="项目轨道"></div>
+    <aside id="inspector" class="inspector" aria-label="项目详情"></aside>
+    <div class="entry">
+      <button id="new-issue" class="request-button">提出需求</button>
+    </div>
+    <div class="render-controls">
+      <span id="render-status" role="status" hidden></span>
+      <button id="motion" class="outline" aria-pressed="false">暂停</button>
+    </div>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title"></h2><form method="dialog"><button class="icon-button" aria-label="关闭">×</button></form></div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <noscript>项目宇宙需要启用 JavaScript。</noscript>
+  <script src="/deployment-config.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

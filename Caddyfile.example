@@ -1,0 +1,11 @@
+https://nexus.example.org {
+    reverse_proxy 127.0.0.1:4205 {
+        flush_interval -1
+    }
+}
+
+https://nexus.example.org:8443 {
+    reverse_proxy 127.0.0.1:8090 {
+        flush_interval -1
+    }
+}
